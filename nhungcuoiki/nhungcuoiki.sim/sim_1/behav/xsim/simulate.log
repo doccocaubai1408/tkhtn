@@ -1,0 +1,14 @@
+Time resolution is 1 ps
+Note: TEST1: write PERIOD=100000 (1ms @ 100MHz)
+Time: 255 ns  Iteration: 0  Process: /tb_tick_timer_axi/stim  File: D:/luu_vivado_cho_nay/ip_repo/nhungcuoiki/nhungcuoiki.srcs/sim_1/new/tb.vhd
+Note: TEST2: CLR
+Time: 285 ns  Iteration: 1  Process: /tb_tick_timer_axi/stim  File: D:/luu_vivado_cho_nay/ip_repo/nhungcuoiki/nhungcuoiki.srcs/sim_1/new/tb.vhd
+Note: TEST3: EN=1
+Time: 325 ns  Iteration: 1  Process: /tb_tick_timer_axi/stim  File: D:/luu_vivado_cho_nay/ip_repo/nhungcuoiki/nhungcuoiki.srcs/sim_1/new/tb.vhd
+Note: COUNT0=0
+Time: 405 ns  Iteration: 1  Process: /tb_tick_timer_axi/stim  File: D:/luu_vivado_cho_nay/ip_repo/nhungcuoiki/nhungcuoiki.srcs/sim_1/new/tb.vhd
+Note: ALL TESTS PASSED ?
+Time: 6006625 ns  Iteration: 1  Process: /tb_tick_timer_axi/stim  File: D:/luu_vivado_cho_nay/ip_repo/nhungcuoiki/nhungcuoiki.srcs/sim_1/new/tb.vhd
+Note: WAVE: tb_tick_pulse spacing is exactly 1ms; tb_count increments exactly +1 per pulse
+Time: 6006625 ns  Iteration: 1  Process: /tb_tick_timer_axi/stim  File: D:/luu_vivado_cho_nay/ip_repo/nhungcuoiki/nhungcuoiki.srcs/sim_1/new/tb.vhd
+INFO: xsimkernel Simulation Memory Usage: 15880 KB (Peak: 15880 KB), Simulation CPU Usage: 26296 ms

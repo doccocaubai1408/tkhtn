@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="nhung_cuoi_ki" location="D:/v/nhung_cuoi_ki" platform="D:/v/nhungcuoiki/export/nhungcuoiki/nhungcuoiki.xpfm" platformUID="xilinx:arty-a7-35::0.0(custom)" systemProject="nhung_cuoi_ki_system" sysConfig="nhungcuoiki" runtime="cpp" cpu="standalone_microblaze_0" cpuInstance="microblaze_0" os="standalone" mssSignature="d9da5690a3b90befcc08397e561a8d13">
+  <configuration name="Debug" id="xilinx.gnu.mb.exe.debug.1051460326">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.mb.exe.release.1660175916" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>

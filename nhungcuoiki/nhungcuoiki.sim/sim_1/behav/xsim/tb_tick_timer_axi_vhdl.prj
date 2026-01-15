@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../tick_timer_0/hdl/tick_timer_v1_0_S00_AXI.vhd" \
+"../../../../nhungcuoiki.srcs/sim_1/new/tb.vhd" \
+
+# Do not sort compile order
+nosort
